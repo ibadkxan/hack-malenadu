@@ -1,0 +1,21 @@
+product_id,product_name,review,rating,user
+1,Smart Kettle,"bought this for my mom, she loves it! makes chai quickly and easy to clean",5,user1
+1,Smart Kettle,"stopped working after 3 days, very disappointed",1,user2
+1,Smart Kettle,This product exceeded my expectations in every way. Highly recommend.,5,user3
+1,Smart Kettle,cord is too short and heating is slow,3,user4
+1,Smart Kettle,"wow amazing product, broke in 2 days, very impressive 👍",1,user5
+2,Wireless Earbuds,sound quality is amazing and bass is great,5,user6
+2,Wireless Earbuds,"battery drains fast, not worth the money",2,user7
+2,Wireless Earbuds,Great product. Excellent quality. Highly recommend.,5,user8
+2,Wireless Earbuds,left earbud stopped working after a week yaar,2,user9
+2,Wireless Earbuds,fit is uncomfortable and hurts after long use,3,user10
+3,Office Chair,very comfortable for long working hours,4,user11
+3,Office Chair,"back support broke in 10 days, waste of money",1,user12
+3,Office Chair,"premium build quality and ergonomic design, highly recommended",5,user13
+3,Office Chair,assembly was confusing and took too long,2,user14
+3,Office Chair,seat cushion became flat within a week,2,user15
+4,Smartphone Stand,"simple and useful, holds phone properly",4,user16
+4,Smartphone Stand,plastic quality feels cheap,2,user17
+4,Smartphone Stand,Excellent product. Works perfectly. Highly recommend.,5,user18
+4,Smartphone Stand,"not stable, phone keeps slipping",2,user19
+4,Smartphone Stand,good for price but could be sturdier,3,user20
